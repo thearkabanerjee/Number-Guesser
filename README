@@ -1,0 +1,5 @@
+a number guesser game where one can guess numbers and the game will tell them if they are too high or too low
+
+each decision will give a message to the user
+
+the user will be able to guess a number between 1 and 100
